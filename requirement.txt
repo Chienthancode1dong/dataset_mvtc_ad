@@ -1,0 +1,4 @@
+python -m venv yolo_env
+pip install --upgrade pip
+pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cpu
+pip install ultralytics opencv-python tqdm colorama matplotlib pyyaml

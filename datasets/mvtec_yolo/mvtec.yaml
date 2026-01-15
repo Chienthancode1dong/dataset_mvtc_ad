@@ -1,0 +1,13 @@
+# Dataset config for YOLOv8-seg (MVTec AD - bottle)
+path: D:/study hard/python/dataset_mvtc_ad/datasets/mvtec_yolo
+
+train: images/train
+val: images/val
+
+nc: 5
+names:
+  - crack
+  -  faulty_imprint
+  -  poke
+  -  scratch
+  - squeeze
